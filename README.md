@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [https://www.frontendmentor.io/solutions/time-tracking-dashboard-P07BzRDLYP](https://www.frontendmentor.io/solutions/time-tracking-dashboard-P07BzRDLYP)
+- Live Site URL: [https://aiy7788.github.io/time-tracking-dashboard/](https://aiy7788.github.io/time-tracking-dashboard/)
 
 ## My process
 
